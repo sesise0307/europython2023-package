@@ -1,7 +1,15 @@
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.clas
-.ipynb_checkpoints/
+
+# Packaging artifacts
 *.egg-info/
 build/
 dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments managed by uv
+.venv/
