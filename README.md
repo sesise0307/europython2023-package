@@ -23,6 +23,27 @@ and even share with your colleagues and friends.
 
 ## [Slides](./slides.pdf)
 
+## Environment setup with uv
+
+This repository now recommends the
+[uv](https://github.com/astral-sh/uv) packaging and environment manager for
+creating repeatable Python environments. With uv installed you can run
+
+```bash
+uv sync
+```
+
+to create a `.venv/` folder containing the dependencies declared in
+`pyproject.toml`. Subsequent commands such as launching notebooks or building
+the package can be executed inside the environment via `uv run`, for example:
+
+```bash
+uv run jupyter notebook notebook/1_data_loading.ipynb
+uv run python -m build
+```
+
+More detailed instructions live in [`docs/development-with-uv.md`](./docs/development-with-uv.md).
+
 ## Outline
 
 ### Introduction
